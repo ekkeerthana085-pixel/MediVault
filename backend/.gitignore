@@ -1,0 +1,15 @@
+
+# Dependencies
+node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# SQLite database files
+database/*.db
+database/*.db-shm
+database/*.db-wal
+
+# Uploaded medical documents
+uploads/*
